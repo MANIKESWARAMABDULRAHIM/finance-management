@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140" fill="none">
+  <defs>
+    <linearGradient id="bgWarn" x1="0" y1="0" x2="140" y2="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFBEB"/>
+      <stop offset="100%" stop-color="#FEF3C7"/>
+    </linearGradient>
+    <linearGradient id="triWarn" x1="30" y1="26" x2="110" y2="114" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+  </defs>
+  <rect width="140" height="140" rx="28" fill="url(#bgWarn)"/>
+  <circle cx="106" cy="34" r="13" fill="#FBBF24" fill-opacity="0.3"/>
+  <circle cx="32" cy="108" r="10" fill="#F59E0B" fill-opacity="0.2"/>
+  <path d="M64.2 31.5C66.8 27 73.2 27 75.8 31.5L111.5 93.8C114.1 98.3 110.9 104 105.7 104H34.3C29.1 104 25.9 98.3 28.5 93.8L64.2 31.5Z" fill="url(#triWarn)"/>
+  <rect x="66" y="51" width="8" height="27" rx="4" fill="#FFFFFF"/>
+  <circle cx="70" cy="89" r="5" fill="#FFFFFF"/>
+</svg>

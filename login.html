@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login — UDYVEXA SmartFinance</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="ambient-bg" aria-hidden="true">
+        <span class="ambient-orb orb-1"></span>
+        <span class="ambient-orb orb-2"></span>
+    </div>
+
+    <header class="auth-topbar auth-topbar-minimal auth-topbar-end">
+        <div class="auth-topbar-actions">
+            <button type="button" id="themeToggleBtn" class="icon-pill-btn theme-toggle" aria-label="Toggle dark mode" title="Toggle dark or light mode">
+                <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="5" />
+                    <line x1="12" y1="1" x2="12" y2="3" />
+                    <line x1="12" y1="21" x2="12" y2="23" />
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+                    <line x1="1" y1="12" x2="3" y2="12" />
+                    <line x1="21" y1="12" x2="23" y2="12" />
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+                </svg>
+                <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                </svg>
+                <span id="themeToggleLabel" class="theme-label">Dark</span>
+            </button>
+        </div>
+    </header>
+
+    <main class="auth-page">
+        <div class="auth-split-shell">
+            <aside class="auth-visual-panel">
+                <div class="auth-photo-wrap">
+                    <img
+                        src="assets/photo-office.jpg"
+                        alt="Business professional reviewing UDYVEXA SmartFinance analytics on laptop and smartphone"
+                    >
+                </div>
+                <div class="auth-visual-copy">
+                    <span class="eyebrow-pill">UDYVEXA SmartFinance</span>
+                    <h2>Clarity for Every Rupee You Earn &amp; Spend</h2>
+                    <p>Sign in with your registered credentials to access your personal dashboard, budgets, savings goals, and visual analytics.</p>
+                </div>
+            </aside>
+
+            <section class="auth-box" aria-labelledby="loginHeading">
+                <div class="auth-box-header">
+                    <h1 id="loginHeading">Welcome Back</h1>
+                    <p>Sign in to open your UDYVEXA SmartFinance workspace.</p>
+                </div>
+
+                <form id="loginForm" class="auth-form" autocomplete="off" novalidate>
+                    <div class="field-group">
+                        <label for="loginEmail">Email Address</label>
+                        <input type="email" id="loginEmail" name="udyvexa_login_email" placeholder="Enter your email" autocomplete="off" required>
+                    </div>
+
+                    <div class="field-group">
+                        <label for="loginPassword">Password</label>
+                        <div class="password-input-wrap">
+                            <input type="password" id="loginPassword" name="udyvexa_login_password" placeholder="Enter your password" autocomplete="new-password" required>
+                            <button type="button" class="password-toggle-btn" data-toggle-password="loginPassword" aria-label="Show password">
+                                Show
+                            </button>
+                        </div>
+                    </div>
+
+                    <p id="loginFeedback" class="form-feedback" aria-live="polite"></p>
+                    <button type="submit" class="btn btn-primary btn-full">Login</button>
+                </form>
+
+                <div class="auth-footer-links">
+                    <p>New user? <a href="register.html" class="text-link-btn">Register here</a></p>
+                </div>
+
+                <p class="auth-demo-note">
+                    Educational frontend demonstration using LocalStorage &amp; SessionStorage. Browser-side storage is not production authentication.
+                </p>
+            </section>
+        </div>
+    </main>
+
+    <script type="module" src="js/loginPage.js"></script>
+</body>
+
+</html>

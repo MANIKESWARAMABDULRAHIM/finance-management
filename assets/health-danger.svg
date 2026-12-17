@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140" fill="none">
+  <defs>
+    <linearGradient id="bgBad" x1="0" y1="0" x2="140" y2="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF1F2"/>
+      <stop offset="100%" stop-color="#FFE4E6"/>
+    </linearGradient>
+    <linearGradient id="badgeBad" x1="30" y1="26" x2="110" y2="114" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F43F5E"/>
+      <stop offset="100%" stop-color="#BE123C"/>
+    </linearGradient>
+  </defs>
+  <rect width="140" height="140" rx="28" fill="url(#bgBad)"/>
+  <circle cx="108" cy="32" r="14" fill="#FB7185" fill-opacity="0.25"/>
+  <circle cx="30" cy="108" r="10" fill="#E11D48" fill-opacity="0.2"/>
+  <circle cx="70" cy="70" r="44" fill="url(#badgeBad)"/>
+  <path d="M53 53L87 87M87 53L53 87" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"/>
+  <path d="M84 106L98 118L114 102" stroke="#BE123C" stroke-opacity="0.3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
