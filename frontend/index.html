@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UDYVEXA SmartFinance — Smart Personal Finance &amp; Expense Management</title>
+    <link rel="icon" type="image/png" href="assets/udyvexa-logo.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="ambient-bg" aria-hidden="true">
+        <span class="ambient-orb orb-1"></span>
+        <span class="ambient-orb orb-2"></span>
+    </div>
+
+    <!-- Public Navigation Bar -->
+    <header class="public-navbar">
+        <div class="public-navbar-inner">
+            <a href="#publicHome" class="udyvexa-brand" aria-label="UDYVEXA SmartFinance Home">
+                <span class="logo-surface">
+                    <img src="assets/udyvexa-logo.png" alt="UDYVEXA official logo" class="udyvexa-logo-img">
+                </span>
+                <span class="product-tag">SmartFinance</span>
+            </a>
+
+            <div class="public-nav-actions">
+                <button type="button" id="themeToggleBtn" class="icon-pill-btn theme-toggle" aria-label="Toggle dark mode" title="Toggle dark or light mode">
+                    <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="5" />
+                        <line x1="12" y1="1" x2="12" y2="3" />
+                        <line x1="12" y1="21" x2="12" y2="23" />
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+                        <line x1="1" y1="12" x2="3" y2="12" />
+                        <line x1="21" y1="12" x2="23" y2="12" />
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+                    </svg>
+                    <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                    </svg>
+                    <span id="themeToggleLabel" class="theme-label">Dark</span>
+                </button>
+
+                <button type="button" id="publicMenuToggle" class="mobile-nav-toggle" aria-label="Toggle public menu" aria-expanded="false">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <line x1="3" y1="6" x2="21" y2="6" />
+                        <line x1="3" y1="12" x2="21" y2="12" />
+                        <line x1="3" y1="18" x2="21" y2="18" />
+                    </svg>
+                </button>
+            </div>
+
+            <nav class="public-nav" id="publicNavMenu" aria-label="Public navigation">
+                <a href="#publicHome" class="public-nav-link">Home</a>
+                <a href="#publicAbout" class="public-nav-link">About Us</a>
+                <a href="#publicFeatures" class="public-nav-link">Features</a>
+                <a href="#publicContact" class="public-nav-link">Contact Us</a>
+                <a href="login.html" class="btn btn-primary btn-sm">Get Started</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="publicHome" class="public-hero">
+            <div class="public-hero-grid">
+                <div class="public-hero-copy">
+                    <span class="eyebrow-pill">UDYVEXA Technologies • SmartFinance</span>
+                    <h1>Take Control of Your Financial Future</h1>
+                    <p>
+                        Manage your income, track expenses, plan monthly budgets, and achieve your savings goals with clarity using UDYVEXA SmartFinance.
+                    </p>
+                    <div class="hero-cta-row">
+                        <a href="login.html" class="btn btn-primary">
+                            Get Started
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <line x1="5" y1="12" x2="19" y2="12" />
+                                <polyline points="12 5 19 12 12 19" />
+                            </svg>
+                        </a>
+                        <a href="#publicFeatures" class="btn btn-outline">Explore Features</a>
+                    </div>
+
+                    <div class="hero-highlights">
+                        <div class="highlight-item">
+                            <strong>Live ₹ Ledger</strong>
+                            <span>Dynamic balance tracking</span>
+                        </div>
+                        <div class="highlight-item">
+                            <strong>Smart Budgets</strong>
+                            <span>Threshold spending alerts</span>
+                        </div>
+                        <div class="highlight-item">
+                            <strong>Visual Insights</strong>
+                            <span>Monthly charts &amp; trends</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="public-hero-visual">
+                    <div class="hero-visual-stack">
+                        <div class="hero-image-frame card-3d-tilt">
+                            <img
+                                src="assets/hero-finance.jpg"
+                                alt="UDYVEXA SmartFinance 3D glassmorphic cards, rupee coins, and growth analytics illustration"
+                                width="640"
+                                height="380"
+                            >
+                        </div>
+                        <div class="hero-floating-duo">
+                            <div class="floating-lifestyle-card">
+                                <img
+                                    src="assets/photo-professional.jpg"
+                                    alt="Young professional reviewing personal finances on a laptop"
+                                    width="96"
+                                    height="72"
+                                >
+                                <div>
+                                    <strong>Built for Everyday Clarity</strong>
+                                    <span>Real-time income, budgets &amp; savings</span>
+                                </div>
+                            </div>
+                            <div class="floating-3d-mini">
+                                <img
+                                    src="assets/3d-analytics.jpg"
+                                    alt="3D financial analytics charts and rupee coins"
+                                    width="64"
+                                    height="64"
+                                >
+                                <div>
+                                    <strong>3D Insights</strong>
+                                    <span>Live ₹ trends</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Continuous Smooth Horizontal Lifestyle & Finance Gallery -->
+        <section id="publicGallery" class="gallery-section" aria-label="Financial lifestyle gallery">
+            <div class="gallery-header">
+                <span class="section-kicker">Smart Money Habits</span>
+                <h2>Designed for Modern Financial Planning</h2>
+            </div>
+
+            <div class="gallery-marquee">
+                <div class="gallery-track">
+                    <figure class="gallery-card">
+                        <img src="assets/photo-professional.jpg" alt="Professional reviewing personal finance dashboard on laptop" loading="lazy">
+                        <figcaption>Income &amp; Cashflow Clarity</figcaption>
+                    </figure>
+                    <figure class="gallery-card">
+                        <img src="assets/3d-analytics.jpg" alt="3D glassmorphic analytics cards, pie chart, and rupee coins" loading="lazy">
+                        <figcaption>3D Visual Analytics</figcaption>
+                    </figure>
+                    <figure class="gallery-card">
+                        <img src="assets/photo-budget.jpg" alt="Two professionals discussing monthly budget charts on a tablet" loading="lazy">
+                        <figcaption>Collaborative Monthly Budgeting</figcaption>
+                    </figure>
+                    <figure class="gallery-card">
+                        <img src="assets/3d-savings.jpg" alt="3D savings vault shield with rupee coins and rising progress bars" loading="lazy">
+                        <figcaption>Protected Savings Milestones</figcaption>
+                    </figure>
+                    <figure class="gallery-card">
+                        <img src="assets/photo-office.jpg" alt="Woman reviewing digital financial tools on smartphone and laptop" loading="lazy">
+                        <figcaption>Smart Expense Tracking</figcaption>
+                    </figure>
+                    <figure class="gallery-card">
+                        <img src="assets/hero-finance.jpg" alt="3D glassmorphic cards, rupee coins, and financial growth charts" loading="lazy">
+                        <figcaption>Goal-Focused Wealth</figcaption>
+                    </figure>
+                </div>
+
+                <div class="gallery-track" aria-hidden="true">
+                    <figure class="gallery-card">
+                        <img src="assets/photo-professional.jpg" alt="" loading="lazy">
+                        <figcaption>Income &amp; Cashflow Clarity</figcaption>
+                    </figure>
+                    <figure class="gallery-card">
+                        <img src="assets/3d-analytics.jpg" alt="" loading="lazy">
+                        <figcaption>3D Visual Analytics</figcaption>
+                    </figure>
+                    <figure class="gallery-card">
+                        <img src="assets/photo-budget.jpg" alt="" loading="lazy">
+                        <figcaption>Collaborative Monthly Budgeting</figcaption>
+                    </figure>
+                    <figure class="gallery-card">
+                        <img src="assets/3d-savings.jpg" alt="" loading="lazy">
+                        <figcaption>Protected Savings Milestones</figcaption>
+                    </figure>
+                    <figure class="gallery-card">
+                        <img src="assets/photo-office.jpg" alt="" loading="lazy">
+                        <figcaption>Smart Expense Tracking</figcaption>
+                    </figure>
+                    <figure class="gallery-card">
+                        <img src="assets/hero-finance.jpg" alt="" loading="lazy">
+                        <figcaption>Goal-Focused Wealth</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="publicAbout" class="public-section">
+            <div class="about-split-layout">
+                <div class="about-photo-card">
+                    <img
+                        src="assets/photo-budget.jpg"
+                        alt="Team planning monthly budgets and savings goals with digital charts"
+                        loading="lazy"
+                    >
+                </div>
+
+                <div class="about-copy">
+                    <span class="section-kicker">About Us</span>
+                    <h2>Purpose-Built Personal Finance by UDYVEXA Technologies</h2>
+                    <p>
+                        UDYVEXA SmartFinance helps individuals turn scattered daily transactions into a clear financial plan. By organizing income sources, categorizing expenses, enforcing monthly budgets, and tracking savings milestones in one place, it makes disciplined money management effortless.
+                    </p>
+                    <div class="about-mini-points">
+                        <div class="mini-point">
+                            <strong>All-in-One Workspace</strong>
+                            <span>Track inflows, outflows, budgets, and goals without switching tools.</span>
+                        </div>
+                        <div class="mini-point">
+                            <strong>Data Portability</strong>
+                            <span>Export structured CSV reports or back up and restore JSON records anytime.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section (All 6 Required Capabilities) -->
+        <section id="publicFeatures" class="public-section">
+            <div class="public-section-header">
+                <span class="section-kicker">Platform Capabilities</span>
+                <h2>Everything You Need to Manage Money Smartly</h2>
+                <p>Focused tools engineered for clarity, speed, and everyday financial discipline.</p>
+            </div>
+
+            <div class="showcase-3d-grid">
+                <article class="showcase-3d-card card-3d-tilt">
+                    <div class="showcase-3d-media">
+                        <img src="assets/3d-savings.jpg" alt="3D savings vault and milestone growth bars" loading="lazy">
+                    </div>
+                    <div class="showcase-3d-body">
+                        <span class="section-kicker">Budgets &amp; Savings</span>
+                        <h3>3D Milestone &amp; Limit Visibility</h3>
+                        <p>Monitor monthly spending ceilings and goal contributions with instant progress bars and alerts.</p>
+                    </div>
+                </article>
+
+                <article class="showcase-3d-card card-3d-tilt">
+                    <div class="showcase-3d-media">
+                        <img src="assets/3d-analytics.jpg" alt="3D financial analytics glass cards and rupee coins" loading="lazy">
+                    </div>
+                    <div class="showcase-3d-body">
+                        <span class="section-kicker">Interactive Analytics</span>
+                        <h3>Month-Wise Cashflow Intelligence</h3>
+                        <p>Compare monthly income against expenses, track net savings trends, and break down categories visually.</p>
+                    </div>
+                </article>
+            </div>
+
+            <div class="features-grid">
+                <article class="feature-card">
+                    <div class="feature-icon" aria-hidden="true">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="23 6 13.5 15.5 8.5 10.5 1 18" />
+                            <polyline points="17 6 23 6 23 12" />
+                        </svg>
+                    </div>
+                    <h3>Income Tracking</h3>
+                    <p>Record salary, freelance, and recurring income sources with instant search, edit, and delete controls.</p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon" aria-hidden="true">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="5" width="20" height="14" rx="2" />
+                            <line x1="2" y1="10" x2="22" y2="10" />
+                        </svg>
+                    </div>
+                    <h3>Expense Management</h3>
+                    <p>Categorize expenses, search descriptions, filter by category or date, and sort with pagination.</p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon" aria-hidden="true">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 20V10" />
+                            <path d="M18 20V4" />
+                            <path d="M6 20v-4" />
+                        </svg>
+                    </div>
+                    <h3>Monthly Budgeting</h3>
+                    <p>Set monthly spending ceilings and get proactive threshold alerts as you approach or exceed limits.</p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon" aria-hidden="true">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10" />
+                            <circle cx="12" cy="12" r="4" />
+                        </svg>
+                    </div>
+                    <h3>Savings Goals</h3>
+                    <p>Create dedicated financial targets, add contributions, and monitor remaining amounts visually.</p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon" aria-hidden="true">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21.21 15.89A10 10 0 1 1 8 2.83" />
+                            <path d="M22 12A10 10 0 0 0 12 2v10z" />
+                        </svg>
+                    </div>
+                    <h3>Financial Analytics</h3>
+                    <p>Visualize monthly cashflow, savings trends, category breakdown, and live INR currency rates.</p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon" aria-hidden="true">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
+                        </svg>
+                    </div>
+                    <h3>Transaction History</h3>
+                    <p>Review chronological activity on your dashboard and export clean CSV or JSON records anytime.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Contact Us Section (No invented email/phone/address) -->
+        <section id="publicContact" class="public-section">
+            <div class="public-section-header">
+                <span class="section-kicker">Contact Us</span>
+                <h2>Connect with UDYVEXA Technologies</h2>
+                <p>Use the inquiry form below or configure official company contact channels here.</p>
+            </div>
+
+            <div class="contact-layout">
+                <div class="contact-info-grid">
+                    <div class="contact-card">
+                        <span class="contact-label">Organization</span>
+                        <strong>UDYVEXA Software &amp; Digital Technologies Pvt. Ltd.</strong>
+                        <small>Product: UDYVEXA SmartFinance</small>
+                    </div>
+                    <div class="contact-card">
+                        <span class="contact-label">Support Channel</span>
+                        <strong><a href="mailto:22jr1a05b7@gmail.com" class="contact-email-link">22jr1a05b7@gmail.com</a></strong>
+                        <small>Direct mail-to-mail inquiries &amp; replies</small>
+                    </div>
+                    <div class="contact-card">
+                        <span class="contact-label">Office &amp; Phone</span>
+                        <strong>Official address &amp; phone not yet configured</strong>
+                        <small>Add verified company details when available</small>
+                    </div>
+                </div>
+
+                <form id="contactForm" class="contact-form" novalidate>
+                    <h3>Send an Inquiry</h3>
+                    <div class="field-group">
+                        <label for="contactName">Your Name</label>
+                        <input type="text" id="contactName" placeholder="Enter your full name" required>
+                    </div>
+                    <div class="field-group">
+                        <label for="contactEmail">Your Email</label>
+                        <input type="email" id="contactEmail" placeholder="Enter your email address" required>
+                    </div>
+                    <div class="field-group">
+                        <label for="contactMessage">Message</label>
+                        <textarea id="contactMessage" rows="3" placeholder="How can UDYVEXA SmartFinance help?" required></textarea>
+                    </div>
+                    <p id="contactFeedback" class="form-feedback" aria-live="polite"></p>
+                    <div id="contactMailtoFallback" class="contact-mailto-fallback" hidden></div>
+                    <button type="submit" id="contactSubmitBtn" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="public-footer">
+        <div class="public-footer-inner">
+            <div class="udyvexa-brand">
+                <span class="logo-surface">
+                    <img src="assets/udyvexa-logo.png" alt="UDYVEXA official logo" class="udyvexa-logo-img udyvexa-logo-sm">
+                </span>
+                <span class="product-tag">SmartFinance</span>
+            </div>
+
+            <nav class="footer-links" aria-label="Footer navigation">
+                <a href="#publicHome">Home</a>
+                <a href="#publicAbout">About Us</a>
+                <a href="#publicFeatures">Features</a>
+                <a href="#publicContact">Contact Us</a>
+                <a href="login.html">Login</a>
+                <a href="register.html">Register</a>
+            </nav>
+
+            <p class="footer-note">&copy; 2026 UDYVEXA Technologies. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script type="module" src="js/landing.js"></script>
+</body>
+
+</html>
