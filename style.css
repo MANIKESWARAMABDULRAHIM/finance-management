@@ -981,6 +981,22 @@ textarea:focus {
     color: var(--text-muted);
 }
 
+.contact-email-link {
+    color: var(--accent-primary);
+    text-decoration: none;
+    word-break: break-word;
+}
+
+.contact-email-link:hover {
+    text-decoration: underline;
+}
+
+.contact-mailto-fallback {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
 .contact-form {
     padding: 24px;
     border-radius: var(--radius-lg);
@@ -3064,7 +3080,18 @@ textarea:focus {
     }
 
     .app-navbar {
-        padding: 0 12px;
+        padding: 0 10px;
+        gap: 6px;
+    }
+
+    .app-navbar-left,
+    .app-navbar-right {
+        gap: 6px;
+        min-width: 0;
+    }
+
+    .app-navbar .logo-surface {
+        padding: 4px 8px;
     }
 
     .product-tag,
@@ -3075,8 +3102,39 @@ textarea:focus {
     }
 
     .udyvexa-logo-nav {
-        height: 24px;
-        max-width: 130px;
+        height: 21px;
+        max-width: 100px;
+    }
+
+    .app-navbar .icon-square-btn {
+        width: 34px;
+        height: 34px;
+    }
+
+    .app-navbar .icon-pill-btn {
+        height: 32px;
+        padding: 0 8px;
+    }
+
+    .app-navbar .user-profile-pill {
+        padding: 2px;
+    }
+
+    .app-navbar .user-avatar {
+        width: 28px;
+        height: 28px;
+        font-size: 11px;
+    }
+
+    .app-navbar .btn-logout {
+        min-height: 32px;
+        padding: 0 10px;
+        font-size: 12px;
+    }
+
+    .health-status-card {
+        flex-direction: column;
+        align-items: flex-start;
     }
 
     .workspace-layout {

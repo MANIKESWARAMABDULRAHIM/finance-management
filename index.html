@@ -5,7 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>UDYVEXA SmartFinance — Smart Personal Finance &amp; Expense Management</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="assets/udyvexa-logo.png">
+    <link rel="stylesheet" href="style.css?v=3">
 </head>
 
 <body>
@@ -353,8 +354,8 @@
                     </div>
                     <div class="contact-card">
                         <span class="contact-label">Support Channel</span>
-                        <strong>Official contact email not yet configured</strong>
-                        <small>Add verified company email when available</small>
+                        <strong><a href="mailto:22jr1a05b7@gmail.com" class="contact-email-link">22jr1a05b7@gmail.com</a></strong>
+                        <small>Direct mail-to-mail inquiries &amp; replies</small>
                     </div>
                     <div class="contact-card">
                         <span class="contact-label">Office &amp; Phone</span>
@@ -378,7 +379,8 @@
                         <textarea id="contactMessage" rows="3" placeholder="How can UDYVEXA SmartFinance help?" required></textarea>
                     </div>
                     <p id="contactFeedback" class="form-feedback" aria-live="polite"></p>
-                    <button type="submit" class="btn btn-primary">Send Message</button>
+                    <div id="contactMailtoFallback" class="contact-mailto-fallback" hidden></div>
+                    <button type="submit" id="contactSubmitBtn" class="btn btn-primary">Send Message</button>
                 </form>
             </div>
         </section>
@@ -407,7 +409,7 @@
         </div>
     </footer>
 
-    <script type="module" src="js/landing.js"></script>
+    <script type="module" src="js/landing.js?v=3"></script>
 </body>
 
 </html>
